@@ -201,6 +201,17 @@ final class AccountsService implements AccountsServiceInterface
         return $this->sendPacket('get', $url);
     }
 
+    public function listAccountClosedTrades(string $accountId, ?string $cursor = null, int $limit = 100): ActionResultInterface
+    {
+        $url = $this->baseUrl.'/'.$this->encodePathSegment($accountId).'/trades/closed';
+        $query = $this->omitNull([
+            'cursor' => $cursor,
+            'limit' => $limit,
+        ]);
+
+        return $this->sendPacket('get', $url, $query);
+    }
+
     public function getAnalyticsDashboard(
         string $accountId,
         ?string $fromUtc = null,

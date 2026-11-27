@@ -72,6 +72,13 @@ interface AccountsServiceInterface
     public function listAccountOpenTrades(string $accountId): ActionResultInterface;
 
     /**
+     * GET /accounts/{account_id}/trades/closed
+     *
+     * Map success `data` with {@see \MmtRiskSdk\Domains\Accounts\ObjectResponses\ClosedTradesPageResponseItem}.
+     */
+    public function listAccountClosedTrades(string $accountId, ?string $cursor = null, int $limit = 100): ActionResultInterface;
+
+    /**
      * GET /accounts/{account_id}/analytics/dashboard
      *
      * Map success `data` with {@see AnalyticsDashboardResponseItem}.
