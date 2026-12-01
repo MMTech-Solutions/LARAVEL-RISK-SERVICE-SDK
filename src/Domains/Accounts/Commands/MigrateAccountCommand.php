@@ -17,6 +17,7 @@ final class MigrateAccountCommand implements CommandInterface
         public float $equity_peak,
         public float $day_equity_start,
         public float $day_balance_start,
+        public bool $recreated = false,
     ) {}
 
     public function toArray(): array
