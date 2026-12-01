@@ -212,6 +212,17 @@ final class AccountsService implements AccountsServiceInterface
         return $this->sendPacket('get', $url, $query);
     }
 
+    public function listAccountsAnalyticsOverview(string $brokerId, ?int $limit = null, ?string $cursor = null): ActionResultInterface
+    {
+        $query = $this->omitNull([
+            'broker_id' => $brokerId,
+            'limit' => $limit,
+            'cursor' => $cursor,
+        ]);
+
+        return $this->sendPacket('get', $this->baseUrl.'/analytics/overview', $query);
+    }
+
     public function getAnalyticsDashboard(
         string $accountId,
         ?string $fromUtc = null,
