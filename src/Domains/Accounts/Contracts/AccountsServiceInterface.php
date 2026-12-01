@@ -79,6 +79,14 @@ interface AccountsServiceInterface
     public function listAccountClosedTrades(string $accountId, ?string $cursor = null, int $limit = 100): ActionResultInterface;
 
     /**
+     * GET /accounts/analytics/overview
+     *
+     * Broker-scoped economics page. Pass `next_cursor` as `$cursor` while `has_more` is true.
+     * Map success `data` with {@see \MmtRiskSdk\Domains\Accounts\ObjectResponses\AccountsAnalyticsOverviewPageResponseItem}.
+     */
+    public function listAccountsAnalyticsOverview(string $brokerId, ?int $limit = null, ?string $cursor = null): ActionResultInterface;
+
+    /**
      * GET /accounts/{account_id}/analytics/dashboard
      *
      * Map success `data` with {@see AnalyticsDashboardResponseItem}.

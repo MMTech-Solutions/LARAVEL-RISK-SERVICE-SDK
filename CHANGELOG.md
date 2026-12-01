@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.31.0] - 2026-12-01
+
+### Added
+
+- **Accounts**: `listAccountsAnalyticsOverview` — `GET /accounts/analytics/overview` with `broker_id`, optional `limit` and `cursor`. Map success `data` with `AccountsAnalyticsOverviewPageResponseItem` and `AccountAnalyticsOverviewRowItem` (`current_balance`, `current_equity`, `current_credit`, `margin`, `free_margin`, `pnl`, `realized_profit`).
+
 ## [3.29.0] - 2026-11-27
 
 ### Added
