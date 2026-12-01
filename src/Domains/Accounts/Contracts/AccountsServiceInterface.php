@@ -82,9 +82,12 @@ interface AccountsServiceInterface
      * GET /accounts/analytics/overview
      *
      * Broker-scoped economics page. Pass `next_cursor` as `$cursor` while `has_more` is true.
+     * `$logins` is sent as repeated `logins[]` query parameters.
      * Map success `data` with {@see \MmtRiskSdk\Domains\Accounts\ObjectResponses\AccountsAnalyticsOverviewPageResponseItem}.
+     *
+     * @param  list<string>|null  $logins
      */
-    public function listAccountsAnalyticsOverview(string $brokerId, ?int $limit = null, ?string $cursor = null): ActionResultInterface;
+    public function listAccountsAnalyticsOverview(string $brokerId, ?int $limit = null, ?string $cursor = null, ?array $logins = null): ActionResultInterface;
 
     /**
      * GET /accounts/{account_id}/analytics/dashboard
