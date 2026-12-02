@@ -221,7 +221,7 @@ final class AccountsService implements AccountsServiceInterface
             'broker_id' => $brokerId,
             'limit' => $limit,
             'cursor' => $cursor,
-            'logins[]' => $logins === null || $logins === [] ? null : array_values($logins),
+            'logins' => $logins === null || $logins === [] ? null : array_values($logins),
         ]);
 
         return $this->sendPacket('get', $this->baseUrl.'/analytics/overview', $query);

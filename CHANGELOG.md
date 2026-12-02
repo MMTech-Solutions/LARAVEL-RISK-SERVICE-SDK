@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **Accounts**: `listAccountsAnalyticsOverview` accepts optional `logins` and sends them as repeated `logins[]` query parameters (`logins[]=10100278&logins[]=1988898`).
+- **Accounts**: `listAccountsAnalyticsOverview` accepts optional `logins` and sends them as a repeated `logins` query parameter (`logins=10100278&logins=1988898`).
 
 ## [3.31.0] - 2026-12-01
 

@@ -82,7 +82,7 @@ interface AccountsServiceInterface
      * GET /accounts/analytics/overview
      *
      * Broker-scoped economics page. Pass `next_cursor` as `$cursor` while `has_more` is true.
-     * `$logins` is sent as repeated `logins[]` query parameters.
+     * `$logins` is sent as a repeated `logins` query parameter (`logins=10100278&logins=1988898`).
      * Map success `data` with {@see \MmtRiskSdk\Domains\Accounts\ObjectResponses\AccountsAnalyticsOverviewPageResponseItem}.
      *
      * @param  list<string>|null  $logins
